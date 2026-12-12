@@ -1,0 +1,45 @@
+{
+  "manifestVersion": 1,
+  "version": "0.1.0",
+  "publisher": "panoone",
+  "license": "LicenseRef-PanoOne",
+  "engines": {
+    "panoone": ">=0.7.0-0 <2.0.0",
+    "pluginApi": "~0.1.0"
+  },
+  "platforms": [
+    "any"
+  ],
+  "id": "panoone.gsv-depth",
+  "displayName": {
+    "en": "Street View depth",
+    "zh-CN": "街景深度",
+    "ja": "ストリートビュー深度",
+    "es": "Profundidad de Street View"
+  },
+  "description": {
+    "en": "Decode Street View depth payloads after acquisition.",
+    "zh-CN": "在采集后解码街景深度数据。",
+    "ja": "取得したストリートビューの深度データを復号します。",
+    "es": "Decodifica los datos de profundidad de Street View tras la adquisición."
+  },
+  "runtime": {
+    "type": "python",
+    "entry": "main.py"
+  },
+  "activation": [],
+  "permissions": {
+    "filesystem": "scoped"
+  },
+  "contributes": {
+    "postprocessors": [
+      {
+        "id": "decode",
+        "parallelByRecord": true
+      }
+    ]
+  },
+  "files": {
+    "main.py": "6b6bc14e6fd284eb51e6040f44e68520b770af13a578084854b2d7475a4df0f0"
+  }
+}
